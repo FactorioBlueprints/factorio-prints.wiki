@@ -1,0 +1,1 @@
+[factorio-prints.com Firebase schema](./firebase-schema.md)
